@@ -1,4 +1,4 @@
-# Generative-AI-Face-Frontalization-
+# Generative-AI-Face-Frontalization
 
 Successfully used the capabilities of Gen AI model to transform face images taken from different angles into a single frontal view Converting face images taken at arbitrary poses and angles into a standardized frontal view using Generative Adversarial Networks (GANs), based on a Two-Pathway GAN (TP-GAN) architecture.
 
