@@ -30,4 +30,4 @@ Results include facial landmark visualizations and frontalization on faces with 
 
 Landmark / boundary detection Pose and expression variety Dotted boundaries Facial landmarks
 
-Future Scope Handling occlusions and extreme pose variations better Refining facial expression generation Real-time frontalization (e.g., video conferencing, live streams) Improved data augmentation and newer generative models Applications in security, healthcare, entertainment, and virtual experiences.
+
